@@ -1,5 +1,5 @@
 # Main window of WinAct Helper  
-![image](https://github.com/VSZ2020/WinAct_Helper/assets/62175152/09de49da-f4ac-4df5-8910-1149c1aa6fda)
+![image](https://github.com/VSZ2020/WinAct_Helper/assets/62175152/09de49da-f4ac-4df5-8910-1149c1aa6fda)  
 Main windows consists of 4 blocks.
 ## Radionuclide information
 The first block contains the half-live of a radionuclide to be used calculated. The half-live expressed in days.  
