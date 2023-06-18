@@ -15,6 +15,7 @@ kidneys    ->UB         1.0000E-005
 EOF Data
 ```
 ## Rows description
+The first two lines are comments. It have additional information about files and are ignored during file reading.   
 `THALF` row contains half-live time for radionuclide under study. Half-live expressed in **days**.  
 `COMPARTMENTS` row contains initial activity (in **Becquerels**) for indicated compartments. This fiels can be empty.  
 `END LIST` is the indicator of compartments list end.  
