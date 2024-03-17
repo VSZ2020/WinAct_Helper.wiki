@@ -1,30 +1,33 @@
 # Main window of WinAct Helper  
-![image](https://github.com/VSZ2020/WinAct_Helper/assets/62175152/09de49da-f4ac-4df5-8910-1149c1aa6fda)  
+![image](https://github.com/VSZ2020/WinAct_Helper/assets/62175152/e415e242-c332-4256-bf2e-c951b51d9464)
+ 
 Main windows consists of 4 blocks.
 ## Radionuclide information
 The first block contains the half-live of a radionuclide to be used calculated. The half-live expressed in days.  
-![image](https://github.com/VSZ2020/WinAct_Helper/assets/62175152/ece3f2d5-e365-44af-a702-5c5b2dec03c6)
+![image](https://github.com/VSZ2020/WinAct_Helper/assets/62175152/87e77b20-2bb3-4057-8dc5-de22c2a79dca)
 
 ## File comments
 This block has two text inputs for additional information about the Input file.  
-![image](https://github.com/VSZ2020/WinAct_Helper/assets/62175152/95ece2a7-de92-46b0-80ac-2748b7e20070)
+![image](https://github.com/VSZ2020/WinAct_Helper/assets/62175152/96a7d86d-4181-42fb-abe7-26493a784a1a)
 
 ## Compartments
-This block has a list with compartments and its initial activity (Bq). You may add a new compartment by clicking `+` button, edit existing compartment by clicking `Edit` button and remove compartment by clicking `-` button on the bottom of window.  
-![image](https://github.com/VSZ2020/WinAct_Helper/assets/62175152/c9f78845-346f-4aa9-a221-cfa22c74ac86)
+This block has a list with compartments and its initial activity (Bq). You may add a new compartment by clicking `+` button, or edit existing compartment by clicking `Edit` button. To remove compartment click `-` button on the bottom of window.  
+![image](https://github.com/VSZ2020/WinAct_Helper/assets/62175152/3244114f-adfc-47fc-abe7-5b0e47779e6f)
 
 ## Transfers
 There is list of transfers between two compartments. The first column `From` contains initial (start) compartment. The second column `To` contains target compartment (end). the last column `Duration (days)` keeps the transfer time between compartments `From` and `To`. The time of transfer expressed in days.  
-![image](https://github.com/VSZ2020/WinAct_Helper/assets/62175152/2b00b51d-244c-4b12-8f85-bbfce036f645)
+![image](https://github.com/VSZ2020/WinAct_Helper/assets/62175152/0830d4ba-58d2-4660-9642-65d12f435196)
 
 # Operations
 There are 3 operation available for transfers and compartments: add, edit and remove.
 ## Compartments
 You may add or edit compartment by clicking corresponding button. The edit window appeared after clicking `+` or `Edit` button.  
-![image](https://github.com/VSZ2020/WinAct_Helper/assets/62175152/c007c9ef-9e98-479a-86cd-642b74baf12f)  
-There is available only 2 fields to input name of compartment and initial activity (in Becquerel).
+![image](https://github.com/VSZ2020/WinAct_Helper/assets/62175152/18e1be20-3910-45ea-8674-e29248615970)
+
+There is available only 2 fields to input a name of compartment and an initial activity (in Becquerel).
 
 ## Transfers
 You may add new or edit existing tranfer by clicking corresponding buttons. The edit window appears after clicking `Add` or `Edit` button.  
-![image](https://github.com/VSZ2020/WinAct_Helper/assets/62175152/f1161049-ee7d-4432-aa34-9f090d63d198)  
+![image](https://github.com/VSZ2020/WinAct_Helper/assets/62175152/0061afc0-c877-4e9b-9b39-a4bb9565019d)
+
 To confirm your changes press `OK` button.
