@@ -28,6 +28,6 @@ There is available only 2 fields to input a name of compartment and an initial a
 
 ## Transfers
 You may add new or edit existing tranfer by clicking corresponding buttons. The edit window appears after clicking `Add` or `Edit` button.  
-![image](https://github.com/VSZ2020/WinAct_Helper/assets/62175152/0061afc0-c877-4e9b-9b39-a4bb9565019d)
+![image](https://github.com/VSZ2020/WinAct_Helper/assets/62175152/8f8df8f5-7b33-4c3e-b928-eebceaceab75)
 
 To confirm your changes press `OK` button.
